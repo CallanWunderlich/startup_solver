@@ -23,7 +23,7 @@ A `StartupSolver` class runs all three and recommends the best opportunity: the 
 
 **Longest playtime:** Massively Multiplayer 44.8 hours, Strategy 36.3 hours, RPG 32.4 hours.
 
-**Best opportunity:** [genre from your output]
+**Best opportunity:** Racing, the genre rated 85% or higher with the fewest competing games.
 
 **Gemini labels (sample of 10 games):** games with both singleplayer and multiplayer averaged 91.2% positive reviews, compared with 75.4% for multiplayer-only games. The sample is small because of free API limits, so this is a starting point, not a firm conclusion.
 
